@@ -1,0 +1,14 @@
+# Entorno Virtual (No se sube)
+Include/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+
+# Dataset pesado (Se entrega por .rar aparte según tu rúbrica)
+Dataset_Emociones/
+CNN_Imagenes/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
